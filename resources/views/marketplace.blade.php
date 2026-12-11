@@ -94,7 +94,7 @@
                         [
                             'name' => 'allofresh',
                             'url' => 'https://allofresh.onelink.me/31rm/3gllsbfi',
-                            'logo' => asset('img/marketplace/allofresh.png'),
+                            'logo' => asset('img/marketplace/allofresh_logo_3.png'),
                         ],
                     ];
                 @endphp
@@ -104,11 +104,7 @@
                         <div class="flex items-center justify-center ~size-32/36 max-md:hidden">
                         </div>
                     @else
-                        <x-marketplace.logo
-                            :name="$marketplace['name']"
-                            :logo="$marketplace['logo']"
-                            :url="$marketplace['url'] ?? null"
-                            type="online"
+                        <x-marketplace.logo :name="$marketplace['name']" :logo="$marketplace['logo']" :url="$marketplace['url'] ?? null" type="online"
                             :position="$loop->iteration" />
                     @endif
                 @endforeach
@@ -198,13 +194,8 @@
 
                 <div class="flex flex-wrap items-center justify-center gap-6">
                     @foreach ($marketplace_logos_2 as $marketplace)
-                        <x-marketplace.logo
-                            :name="$marketplace['name']"
-                            :logo="$marketplace['logo']"
-                            :url="$marketplace['url'] ?? null"
-                            type="offline"
-                            :position="$loop->iteration + 2"
-                            :class="$marketplace['class'] ?? ''" />
+                        <x-marketplace.logo :name="$marketplace['name']" :logo="$marketplace['logo']" :url="$marketplace['url'] ?? null" type="offline"
+                            :position="$loop->iteration + 2" :class="$marketplace['class'] ?? ''" />
                     @endforeach
                 </div>
 
