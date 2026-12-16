@@ -138,9 +138,7 @@
         <line class="cls-4" x1="371.09" y1="330.03" x2="371.09" y2="371.08"/>
         <text class="cls-1" transform="translate(88.56 34.32)"><tspan x="0" y="0">Medan</tspan></text>
         <text class="cls-1" transform="translate(303 265.79)"><tspan x="0" y="0">Majalengka</tspan></text>
-        <circle class="cls-3" cx="291.39" cy="307.51" r="6.34"/>
-        <line class="cls-4" x1="291.39" y1="351.79" x2="291.39" y2="307.47"/>
-        <text class="cls-1" transform="translate(246.85 373.51)"><tspan x="0" y="0">Jakarta</tspan></text>
+
         <text class="cls-1" transform="translate(357.2 395.39)"><tspan x="0" y="0">Semarang</tspan></text>
       </g>
     </g>
