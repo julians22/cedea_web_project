@@ -10,8 +10,7 @@
     </div>
 
     <x-section-banner :imageUrl="asset('img/sosis-salmon.jpg')" :imageLeft="false"
-        imageAlt="Produk olahan ikan CEDEA Seafood untuk sajian keluarga dan bisnis kuliner"
-        :title="__('home.closer.title')">
+        imageAlt="Produk olahan ikan CEDEA Seafood untuk sajian keluarga dan bisnis kuliner" :title="__('home.closer.title')">
         <x-slot:desc>
             <p>{{ __('home.closer.detail') }}</p>
         </x-slot:desc>
@@ -100,7 +99,7 @@
                                 [
                                     'name' => 'allofresh',
                                     'url' => 'https://allofresh.onelink.me/31rm/3gllsbfi',
-                                    'logo' => asset('img/marketplace/allofresh_logo_2.png'),
+                                    'logo' => asset('img/marketplace/allofresh_logo_3.png'),
                                 ],
                                 [
                                     'name' => 'segari',
