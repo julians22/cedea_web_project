@@ -277,12 +277,12 @@
                         Medan Deli, Kota Medan
                         Sumatera Utara 20242',
                     ],
-                    [
-                        'title' => 'PT CitraDimensi Arthali Jakarta',
-                        'content' => 'Perumahan Prasarana Perikanan Samudera Block N No. 11 - 12, JL Pari Raya
-                        Muara Baru Ujung, Jakarta Utara
-                        DKI Jakarta 14440',
-                    ],
+                    // [
+                    //    'title' => 'PT CitraDimensi Arthali Jakarta',
+                    //    'content' => 'Perumahan Prasarana Perikanan Samudera Block N No. 11 - 12, JL Pari Raya
+                    //    Muara Baru Ujung, Jakarta Utara
+                    //    DKI Jakarta 14440',
+                    // ],
                     [
                         'title' => 'PT CitraDimensi Arthali Majalengka',
                         'content' => 'Jl. Raya Cirebon - Bandung Km 35, Sindangwasa Palasah, Majalengka

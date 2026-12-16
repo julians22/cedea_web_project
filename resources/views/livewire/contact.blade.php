@@ -26,7 +26,7 @@
                                 </div>
                                 <a href="tel:(021) 3020 3333">(021) 3020 3333</a>
                             </div>
-                            <div>
+                            {{-- <div>
                                 <div class="font-semibold ~text-lg/xl">Muara Baru Operations Office</div>
                                 <div class=''>
                                     Perum Prasarana Perikanan Samudera
@@ -34,7 +34,7 @@
                                     14440, Indonesia
                                 </div>
                                 <a href="tel:(021) 6602092">(021) 6602092</a>
-                            </div>
+                            </div> --}}
                         </div>
                     </x-contact.item>
 
